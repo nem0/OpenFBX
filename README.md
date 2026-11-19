@@ -1,8 +1,6 @@
-[![Discord Chat](https://img.shields.io/discord/480318777943392266.svg)](https://discord.gg/RgFybs6) 
-[![License](http://img.shields.io/:license-mit-blue.svg)](http://doge.mit-license.org)
-![build status](https://github.com/nem0/openfbx/actions/workflows/build.yml/badge.svg)
-
 # OpenFBX
+
+**OpenFBX is abandoned. You should use [ufbx](https://github.com/ufbx/ufbx). It's in no way worse than OpenFBX.**
 
 Lightweight open source FBX importer. Used in [Lumix Engine](https://github.com/nem0/lumixengine) and [Flax Engine](https://flaxengine.com/). It's an *almost* full-featured importer. It can load geometry (with uvs, normals, tangents, colors), skeletons, animations, blend shapes, materials, textures, cameras and lights.
 
